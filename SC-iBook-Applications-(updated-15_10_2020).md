@@ -12,7 +12,7 @@
 | Tech It Easy 1       	|        i-Book <br> `(DVD)`       	| GooglePlay <br> `(APP)` 	| AppStore <br> `(APP)` 	|                             	|
 | Tech It Easy 2       	|        i-Book <br> `(DVD)`       	| GooglePlay <br> `(APP)` 	| AppStore <br> `(APP)` 	|    MAC Store <br> `(APP)`   	|
 | Tech It Easy 3       	|        i-Book <br> `(DVD)`       	| GooglePlay <br> `(APP)` 	| AppStore <br> `(APP)` 	|    MAC Store <br> `(APP)`   	|
-| Tech It Easy 4       	| i-Book (18 lessons) <br> `(DVD)` 	| GooglePlay <br> `(APP)` 	|     Οκτώβριος 2020    	|                             	|
+| Tech It Easy 4       	| i-Book (18 lessons) <br> `(DVD)` 	| GooglePlay <br> `(APP)` 	| AppStore <br> `(APP)`  	|                             	|
 | **`I LIKE ENGLISH`** 	|                                  	|                         	|                       	|                             	|
 | I Like English 1     	|        i-Book <br> `(DVD)`       	| GooglePlay <br> `(APP)` 	| AppStore <br> `(APP)` 	|                             	|
 | I Like English 2     	|        i-Book <br> `(DVD)`       	| GooglePlay <br> `(APP)` 	| AppStore <br> `(APP)` 	|                             	|
