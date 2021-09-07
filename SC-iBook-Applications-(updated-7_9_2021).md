@@ -24,6 +24,8 @@
 | Twice The Fun 3      	|        i-Book <br> `(DVD)`       	|                         	|                       	|                             	|
 | Twice The Fun 4      	|        i-Book <br> `(DVD)`       	|                         	|                       	|                             	|
 | **`OTHER`**          	|                                  	|                         	|                       	|                             	|
+| Restart 1          	|        i-Book <br> `(DVD)`       	| GooglePlay <br> `(APP)`       | AppStore <br> `(APP)` 	|                         
+
 | Super Fun 2          	|        i-Book <br> `(DVD)`       	|                         	|                       	|                             	|
 | Super Fun 3          	|        i-Book <br> `(DVD)`       	|                         	|                       	|                             	|
 | Teen Spirit A1-A2    	|        i-Book <br> `(DVD)`       	|                         	|                       	|                             	|
