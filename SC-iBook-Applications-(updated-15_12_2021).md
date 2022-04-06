@@ -9,10 +9,10 @@
 | Super Junior A       	|        i-Book <br> `(DVD)`       	| GooglePlay <br> `(APP)` 	| AppStore <br> `(APP)` 	|                             	|
 | Super Junior AtoB    	|        i-Book <br> `(DVD)`       	| GooglePlay <br> `(APP)` 	| AppStore <br> `(APP)` 	|                             	|
 | **`TECH IT EASY`**   	|                                  	|                         	|                       	|                             	|
-| Tech It Easy 1       	|        i-Book <br> `(DVD)`       	| GooglePlay <br> `(APP)` 	| AppStore <br> `(APP)` 	|    MAC Store <br>                              	|
+| Tech It Easy 1       	|        i-Book <br> `(DVD)`       	| GooglePlay <br> `(APP)` 	| AppStore <br> `(APP)` 	|    MAC Store <br> `(APP)`   	|             	|
 | Tech It Easy 2       	|        i-Book <br> `(DVD)`       	| GooglePlay <br> `(APP)` 	| AppStore <br> `(APP)` 	|    MAC Store <br> `(APP)`   	|
 | Tech It Easy 3       	|        i-Book <br> `(DVD)`       	| GooglePlay <br> `(APP)` 	| AppStore <br> `(APP)` 	|    MAC Store <br> `(APP)`   	|
-| Tech It Easy 4       	|        i-Book <br> `(DVD)`	        | GooglePlay <br> `(APP)` 	| AppStore <br> `(APP)` 	|    MAC Store <br>                              	|
+| Tech It Easy 4       	|        i-Book <br> `(DVD)`	        | GooglePlay <br> `(APP)` 	| AppStore <br> `(APP)` 	|    MAC Store <br> `(APP)`   	|                   	|
 | **`I LIKE ENGLISH`** 	|                                  	|                         	|                       	|                             	|
 | I Like English 1     	|        i-Book <br> `(DVD)`       	| GooglePlay <br> `(APP)` 	| AppStore <br> `(APP)` 	|                             	|
 | I Like English 2     	|        i-Book <br> `(DVD)`       	| GooglePlay <br> `(APP)` 	| AppStore <br> `(APP)` 	|                             	|
