@@ -18,7 +18,7 @@
 | I Like English 2     	| i-Book <br> `(DVD)`      	| GooglePlay <br> `(APP)` 	| AppStore <br> `(APP)` 	|                             	|
 | I Like English 3     	| i-Book <br> `(DVD)`      	| GooglePlay <br> `(APP)` 	| AppStore <br> `(APP)` 	|                             	|
 | I Like English B1    	| i-Book <br> `(DVD)`      	| GooglePlay <br> `(APP)` 	| AppStore <br> `(APP)` 	|                             	|
-| **`Insider`**        	|                          	|                         	|                       	|                             	|
+| **`INSIDER`**        	|                          	|                         	|                       	|                             	|
 | Insider B2           	| i-Book <br> `(DVD)`      	| GooglePlay <br> `(APP)` 	| AppStore <br> `(APP)` 	|                             	|
 | **`TWICE THE FUN`**  	|                          	|                         	|                       	|                             	|
 | Twice The Fun 1      	| i-Book <br> `(DVD)`      	|                         	|                       	|                             	|
