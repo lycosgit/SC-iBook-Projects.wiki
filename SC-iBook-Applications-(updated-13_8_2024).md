@@ -4,8 +4,8 @@
 | **`Pre-JUNIOR`**     	|                          	|                         	|                       	|                             	|
 | Little Stars         	| i-Book <br> `(DVD)`      	|                         	|                       	|                             	|
 | **`JUNIOR`**         	|                          	|                         	|                       	|                             	|
-| Hobyville Junior A    | i-Book <br> `(DVD)`      	| GooglePlay <br> `(APP)` 	| AppStore <br> `(APP)` 	|                             	|
-| Hobyville Junior AtoB | i-Book <br> `(DVD)`      	| GooglePlay <br> `(APP)` 	| AppStore <br> `(APP)` 	|                             	|
+| Hobbyville Junior A   | i-Book <br> `(DVD)`      	| GooglePlay <br> `(APP)` 	| AppStore <br> `(APP)` 	|                             	|
+| Hobbyville Junior AtoB| i-Book <br> `(DVD)`      	| GooglePlay <br> `(APP)` 	| AppStore <br> `(APP)` 	|                             	|
 | I Like Junior A      	| i-Book <br> `(DVD)`      	| GooglePlay <br> `(APP)` 	| AppStore <br> `(APP)` 	|                             	|
 | I Like Junior B      	| i-Book <br> `(DVD)`      	| GooglePlay <br> `(APP)` 	| AppStore <br> `(APP)` 	|                             	|
 | Super Junior A       	| i-Book <br> `(DVD)`      	| GooglePlay <br> `(APP)` 	| AppStore <br> `(APP)` 	|                             	|
