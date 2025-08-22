@@ -6,6 +6,7 @@
 | **`JUNIOR`**         	|                          	|                         	|                       	|                             	|
 | Hobbyville Junior A   | i-Book <br> `(DVD)`      	| GooglePlay <br> `(APP)` 	| AppStore <br> `(APP)` 	|                             	|
 | Hobbyville Junior AtoB| i-Book <br> `(DVD)`      	| GooglePlay <br> `(APP)` 	| AppStore <br> `(APP)` 	|                             	|
+| Hobbyville Junior B   | i-Book <br> `(DVD)`      	| GooglePlay <br> `(APP)` 	| AppStore <br> `(APP)` 	|                             	|
 | I Like Junior A      	| i-Book <br> `(DVD)`      	| GooglePlay <br> `(APP)` 	| AppStore <br> `(APP)` 	|                             	|
 | I Like Junior B      	| i-Book <br> `(DVD)`      	| GooglePlay <br> `(APP)` 	| AppStore <br> `(APP)` 	|                             	|
 | Super Junior A       	| i-Book <br> `(DVD)`      	| GooglePlay <br> `(APP)` 	| AppStore <br> `(APP)` 	|                             	|
